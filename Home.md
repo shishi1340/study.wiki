@@ -15,3 +15,4 @@
   * 용어2-1
 # 문서 링크
 [test] (https://github.com/shishi1340/study)
+#꺼라위키 켜라
